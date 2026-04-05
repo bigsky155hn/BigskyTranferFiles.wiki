@@ -2,7 +2,9 @@
 
 ## Overview
 
-BigskyTranferFiles is a Windows desktop application that combines **Server Screen** and **Client Screen** in one executable. It is built for fast internal file sharing and transfer across **same-PC**, **LAN**, **WAN**, and **VPN** scenarios, with support for resumable transfers, client control, optional TLS, and internal software updates.
+BigskyTranferFiles is a Windows desktop application that combines **Server Screen** and **Client Screen** in one executable. It is designed for fast internal file sharing and transfer across **same-PC**, **LAN**, **WAN**, and **VPN** scenarios, with support for resumable transfers, client control, optional TLS, and internal software updates.
+
+This wiki is written for operators and end users working with the **published application package** and **installer artifacts**. It does not assume access to the source code.
 
 ## Core Principles
 
@@ -24,6 +26,21 @@ BigskyTranferFiles is a Windows desktop application that combines **Server Scree
 - Client control through `Kill Client`, `Block IP`, and `Unblock IP`
 - Optional TLS with certificate pinning via `Trust On First Use`
 - Internal update support through local feeds or GitHub Releases
+
+## Distribution Model
+
+BigskyTranferFiles can be distributed as:
+
+- a published application folder
+- a Windows installer
+- a GitHub Release containing the installer and update manifest
+
+In most internal environments, the recommended rollout model is:
+
+1. build the release package
+2. publish `Setup.exe`
+3. install on target machines
+4. use the built-in update flow for future versions
 
 ## Standard Operating Flow
 
@@ -59,4 +76,3 @@ BigskyTranferFiles is a Windows desktop application that combines **Server Scree
 - [Auto Update and GitHub Releases](Auto-Update-and-GitHub-Releases)
 - [Architecture and Security](Architecture-and-Security)
 - [Troubleshooting](Troubleshooting)
-
